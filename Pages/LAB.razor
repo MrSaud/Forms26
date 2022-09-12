@@ -1,0 +1,19 @@
+@page "/lab"
+
+
+<PageTitle>LAB</PageTitle>
+@using BezApp.Data
+@inject WeatherForecastService ForecastService
+
+
+<h1>My LAB</h1>
+
+
+@code{
+     protected override async Task OnInitializedAsync()
+    {
+        MyLAB demo = new MyLAB();
+            var forecasts = await ForecastService.GetForecastAsync(DateTime.Now);
+
+    }
+}
